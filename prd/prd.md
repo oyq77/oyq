@@ -1607,7 +1607,7 @@
 | M2 垂直切片 | Gameplay Programmer, Level Designer | UI Programmer, Systems Programmer, Narrative Designer |
 | M3 Alpha | 全组 | 全组 |
 | M4 Beta | 内容生产线 | QA Tester, Producer |
-| M5 发行 | QA Tester, Community & Marketing | Producer, Systems Programmer |
+| M5 发行候选 | QA Tester, Community & Marketing | Producer, Systems Programmer
 
 ---
 
