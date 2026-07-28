@@ -1,0 +1,55 @@
+# 所有需要生成的角色
+
+| 角色ID | 名称 | 类型 |
+|--------|------|------|
+| CHR_PLR_001 | Jin / 主角烬 | player |
+| ENM_NML_001 | 灰烬爬虫 | normal_enemy |
+| ENM_NML_002 | 灰烬飞蛾 | normal_enemy |
+| ENM_NML_003 | 洞穴蝙蝠 | normal_enemy |
+| ENM_NML_004 | 结晶蛛 | normal_enemy |
+| ENM_NML_005 | 回声甲虫 | normal_enemy |
+| ENM_NML_006 | 洞穴史莱姆 | normal_enemy |
+| ENM_NML_007 | 熔炉工人余烬 | normal_enemy |
+| ENM_NML_008 | 机械蛛 | normal_enemy |
+| ENM_NML_009 | 熔渣史莱姆 | normal_enemy |
+| ENM_NML_010 | 管道鼠 | normal_enemy |
+| ENM_NML_011 | 火焰哨兵 | normal_enemy |
+| ENM_NML_012 | 飞翼余烬 | normal_enemy |
+| ENM_NML_013 | 塔卫兵 | normal_enemy |
+| ENM_NML_014 | 风暴元素 | normal_enemy |
+| ENM_NML_015 | 书虫 | normal_enemy |
+| ENM_NML_016 | 墨水史莱姆 | normal_enemy |
+| ENM_NML_017 | 纸页幽魂 | normal_enemy |
+| ENM_NML_018 | 书架守卫 | normal_enemy |
+| ENM_NML_019 | 记忆碎片 | normal_enemy |
+| ENM_NML_020 | 回声阴影 | normal_enemy |
+| ENM_NML_021 | 核心守卫 | normal_enemy |
+| ENM_NML_022 | 火焰碎片 | normal_enemy |
+| ENM_NML_023 | 残骸虫 | normal_enemy |
+| ENM_NML_024 | 溺亡鼠 | normal_enemy |
+| ENM_NML_025 | 被遗忘者 | normal_enemy |
+| ENM_NML_026 | 空壳王 | normal_enemy |
+| ENM_ELT_001 | 灰墓石像鬼 | elite_enemy |
+| ENM_ELT_002 | 巨型结晶蛛 | elite_enemy |
+| ENM_ELT_003 | 回声雕像 | elite_enemy |
+| ENM_ELT_004 | 熔炉守卫 | elite_enemy |
+| ENM_ELT_005 | 熔渣巨人 | elite_enemy |
+| ENM_ELT_006 | 高塔骑士 | elite_enemy |
+| ENM_ELT_007 | 风暴核心 | elite_enemy |
+| ENM_ELT_008 | 知识守护者 | elite_enemy |
+| ENM_ELT_009 | 记忆守卫 | elite_enemy |
+| ENM_ELT_010 | 影薪王 | elite_enemy |
+| ENM_ELT_011 | 深渊溺者 | elite_enemy |
+| ENM_ELT_012 | 断裂回响 | elite_enemy |
+| BOSS_001 | 结晶守卫 | boss |
+| BOSS_002 | 锻造巨像 | boss |
+| BOSS_003 | 狂风之翼 | boss |
+| BOSS_004 | 知识吞噬者 | boss |
+| BOSS_005 | 残影薪王 | boss |
+| BOSS_006 | 始焰化身 | boss |
+| BOSS_H01 | 灰烬之龙 | boss |
+| BOSS_H02 | 虚空残响 | boss |
+| NPC_AYLA | 铁匠艾拉 | npc |
+| NPC_ED | 守墓人埃德 | npc |
+| NPC_MIRA | 流浪商人米拉 | npc |
+| NPC_SAYEN | 图书管理员赛恩 | npc |

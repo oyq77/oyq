@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://prnwlluk5jco"
+
+[deps]
+
+files=["res://prd/character_handdrawn_crops/manifest.assetId.translation", "res://prd/character_handdrawn_crops/manifest.sourceId.translation", "res://prd/character_handdrawn_crops/manifest.name.translation", "res://prd/character_handdrawn_crops/manifest.group.translation", "res://prd/character_handdrawn_crops/manifest.guideBox.translation", "res://prd/character_handdrawn_crops/manifest.drawBox.translation", "res://prd/character_handdrawn_crops/manifest.modelBoxInCrop.translation", "res://prd/character_handdrawn_crops/manifest.withLabels.translation", "res://prd/character_handdrawn_crops/manifest.modelOnly.translation", "res://prd/character_handdrawn_crops/manifest.note.translation"]
+
+source_file="res://prd/character_handdrawn_crops/manifest.csv"
+dest_files=["res://prd/character_handdrawn_crops/manifest.assetId.translation", "res://prd/character_handdrawn_crops/manifest.sourceId.translation", "res://prd/character_handdrawn_crops/manifest.name.translation", "res://prd/character_handdrawn_crops/manifest.group.translation", "res://prd/character_handdrawn_crops/manifest.guideBox.translation", "res://prd/character_handdrawn_crops/manifest.drawBox.translation", "res://prd/character_handdrawn_crops/manifest.modelBoxInCrop.translation", "res://prd/character_handdrawn_crops/manifest.withLabels.translation", "res://prd/character_handdrawn_crops/manifest.modelOnly.translation", "res://prd/character_handdrawn_crops/manifest.note.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

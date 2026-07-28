@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://be5rak3vdy6s2"
+
+[deps]
+
+files=["res://art_library/06_license_records/license_register.name.translation", "res://art_library/06_license_records/license_register.source.translation", "res://art_library/06_license_records/license_register.source.translation", "res://art_library/06_license_records/license_register.license.translation", "res://art_library/06_license_records/license_register.author.translation", "res://art_library/06_license_records/license_register.attribution.translation", "res://art_library/06_license_records/license_register.usage.translation", "res://art_library/06_license_records/license_register.downloaded.translation", "res://art_library/06_license_records/license_register.status.translation", "res://art_library/06_license_records/license_register.notes.translation"]
+
+source_file="res://art_library/06_license_records/license_register.csv"
+dest_files=["res://art_library/06_license_records/license_register.name.translation", "res://art_library/06_license_records/license_register.source.translation", "res://art_library/06_license_records/license_register.source.translation", "res://art_library/06_license_records/license_register.license.translation", "res://art_library/06_license_records/license_register.author.translation", "res://art_library/06_license_records/license_register.attribution.translation", "res://art_library/06_license_records/license_register.usage.translation", "res://art_library/06_license_records/license_register.downloaded.translation", "res://art_library/06_license_records/license_register.status.translation", "res://art_library/06_license_records/license_register.notes.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

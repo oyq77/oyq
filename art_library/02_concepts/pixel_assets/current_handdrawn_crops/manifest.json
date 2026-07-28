@@ -1,0 +1,1051 @@
+﻿{
+    "generatedAt":  "2026-07-27T02:14:43.979Z",
+    "batchTag":  "oyq-current-handdrawn-crops-batch-006",
+    "sourceManifest":  "E:\\play\\oyq\\oyq\\prd\\character_handdrawn_crops\\manifest.json",
+    "sourceDrawImage":  "E:\\play\\oyq\\oyq\\prd\\allPlayerDraw.jpg",
+    "sourceColorGuide":  "E:\\play\\oyq\\oyq\\prd\\allPlayer.png",
+    "count":  52,
+    "usage":  "Current character model replacement pack. Model-only crops are active sprites; with-label crops are retained as traceable references.",
+    "records":  [
+                    {
+                        "index":  1,
+                        "assetId":  "CHR_PLR_001",
+                        "name":  "jin_player",
+                        "group":  "player",
+                        "sourceId":  "CHAR_PLAYER_001",
+                        "modelOnly":  "model_only/001_CHR_PLR_001_model.png",
+                        "withLabels":  "with_labels/001_CHR_PLR_001_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/001_CHR_PLR_001_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/001_CHR_PLR_001_with_labels.png",
+                        "modelSize":  [
+                                          150,
+                                          259
+                                      ],
+                        "withLabelsSize":  [
+                                               167,
+                                               307
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  2,
+                        "assetId":  "ENM_NML_001",
+                        "name":  "ash_crawler",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_001",
+                        "modelOnly":  "model_only/002_ENM_NML_001_model.png",
+                        "withLabels":  "with_labels/002_ENM_NML_001_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/002_ENM_NML_001_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/002_ENM_NML_001_with_labels.png",
+                        "modelSize":  [
+                                          128,
+                                          92
+                                      ],
+                        "withLabelsSize":  [
+                                               144,
+                                               146
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  3,
+                        "assetId":  "ENM_NML_002",
+                        "name":  "ash_moth",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_002",
+                        "modelOnly":  "model_only/003_ENM_NML_002_model.png",
+                        "withLabels":  "with_labels/003_ENM_NML_002_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/003_ENM_NML_002_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/003_ENM_NML_002_with_labels.png",
+                        "modelSize":  [
+                                          130,
+                                          97
+                                      ],
+                        "withLabelsSize":  [
+                                               147,
+                                               146
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  4,
+                        "assetId":  "ENM_NML_003",
+                        "name":  "cave_bat",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_003",
+                        "modelOnly":  "model_only/004_ENM_NML_003_model.png",
+                        "withLabels":  "with_labels/004_ENM_NML_003_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/004_ENM_NML_003_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/004_ENM_NML_003_with_labels.png",
+                        "modelSize":  [
+                                          119,
+                                          135
+                                      ],
+                        "withLabelsSize":  [
+                                               129,
+                                               146
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  5,
+                        "assetId":  "ENM_NML_004",
+                        "name":  "crystal_spider",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_004",
+                        "modelOnly":  "model_only/005_ENM_NML_004_model.png",
+                        "withLabels":  "with_labels/005_ENM_NML_004_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/005_ENM_NML_004_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/005_ENM_NML_004_with_labels.png",
+                        "modelSize":  [
+                                          128,
+                                          134
+                                      ],
+                        "withLabelsSize":  [
+                                               135,
+                                               146
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  6,
+                        "assetId":  "ENM_NML_005",
+                        "name":  "echo_beetle",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_005",
+                        "modelOnly":  "model_only/006_ENM_NML_005_model.png",
+                        "withLabels":  "with_labels/006_ENM_NML_005_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/006_ENM_NML_005_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/006_ENM_NML_005_with_labels.png",
+                        "modelSize":  [
+                                          119,
+                                          135
+                                      ],
+                        "withLabelsSize":  [
+                                               132,
+                                               146
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  7,
+                        "assetId":  "ENM_NML_006",
+                        "name":  "cave_slime",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_006",
+                        "modelOnly":  "model_only/007_ENM_NML_006_model.png",
+                        "withLabels":  "with_labels/007_ENM_NML_006_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/007_ENM_NML_006_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/007_ENM_NML_006_with_labels.png",
+                        "modelSize":  [
+                                          117,
+                                          135
+                                      ],
+                        "withLabelsSize":  [
+                                               124,
+                                               146
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  8,
+                        "assetId":  "ENM_NML_007",
+                        "name":  "forge_worker",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_007",
+                        "modelOnly":  "model_only/008_ENM_NML_007_model.png",
+                        "withLabels":  "with_labels/008_ENM_NML_007_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/008_ENM_NML_007_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/008_ENM_NML_007_with_labels.png",
+                        "modelSize":  [
+                                          117,
+                                          134
+                                      ],
+                        "withLabelsSize":  [
+                                               131,
+                                               146
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  9,
+                        "assetId":  "ENM_NML_008",
+                        "name":  "mech_spider",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_008",
+                        "modelOnly":  "model_only/009_ENM_NML_008_model.png",
+                        "withLabels":  "with_labels/009_ENM_NML_008_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/009_ENM_NML_008_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/009_ENM_NML_008_with_labels.png",
+                        "modelSize":  [
+                                          139,
+                                          101
+                                      ],
+                        "withLabelsSize":  [
+                                               155,
+                                               146
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  10,
+                        "assetId":  "ENM_NML_009",
+                        "name":  "slag_slime",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_009",
+                        "modelOnly":  "model_only/010_ENM_NML_009_model.png",
+                        "withLabels":  "with_labels/010_ENM_NML_009_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/010_ENM_NML_009_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/010_ENM_NML_009_with_labels.png",
+                        "modelSize":  [
+                                          133,
+                                          101
+                                      ],
+                        "withLabelsSize":  [
+                                               144,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  11,
+                        "assetId":  "ENM_NML_010",
+                        "name":  "pipe_rat",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_010",
+                        "modelOnly":  "model_only/011_ENM_NML_010_model.png",
+                        "withLabels":  "with_labels/011_ENM_NML_010_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/011_ENM_NML_010_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/011_ENM_NML_010_with_labels.png",
+                        "modelSize":  [
+                                          132,
+                                          152
+                                      ],
+                        "withLabelsSize":  [
+                                               147,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  12,
+                        "assetId":  "ENM_NML_011",
+                        "name":  "flame_sentry",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_011",
+                        "modelOnly":  "model_only/012_ENM_NML_011_model.png",
+                        "withLabels":  "with_labels/012_ENM_NML_011_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/012_ENM_NML_011_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/012_ENM_NML_011_with_labels.png",
+                        "modelSize":  [
+                                          107,
+                                          150
+                                      ],
+                        "withLabelsSize":  [
+                                               129,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  13,
+                        "assetId":  "ENM_NML_012",
+                        "name":  "winged_ember",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_012",
+                        "modelOnly":  "model_only/013_ENM_NML_012_model.png",
+                        "withLabels":  "with_labels/013_ENM_NML_012_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/013_ENM_NML_012_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/013_ENM_NML_012_with_labels.png",
+                        "modelSize":  [
+                                          107,
+                                          112
+                                      ],
+                        "withLabelsSize":  [
+                                               135,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  14,
+                        "assetId":  "ENM_NML_013",
+                        "name":  "tower_guard",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_013",
+                        "modelOnly":  "model_only/014_ENM_NML_013_model.png",
+                        "withLabels":  "with_labels/014_ENM_NML_013_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/014_ENM_NML_013_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/014_ENM_NML_013_with_labels.png",
+                        "modelSize":  [
+                                          109,
+                                          116
+                                      ],
+                        "withLabelsSize":  [
+                                               132,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  15,
+                        "assetId":  "ENM_NML_014",
+                        "name":  "storm_elemental",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_014",
+                        "modelOnly":  "model_only/015_ENM_NML_014_model.png",
+                        "withLabels":  "with_labels/015_ENM_NML_014_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/015_ENM_NML_014_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/015_ENM_NML_014_with_labels.png",
+                        "modelSize":  [
+                                          105,
+                                          151
+                                      ],
+                        "withLabelsSize":  [
+                                               124,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  16,
+                        "assetId":  "ENM_NML_015",
+                        "name":  "book_worm",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_015",
+                        "modelOnly":  "model_only/016_ENM_NML_015_model.png",
+                        "withLabels":  "with_labels/016_ENM_NML_015_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/016_ENM_NML_015_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/016_ENM_NML_015_with_labels.png",
+                        "modelSize":  [
+                                          119,
+                                          114
+                                      ],
+                        "withLabelsSize":  [
+                                               131,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  17,
+                        "assetId":  "ENM_NML_016",
+                        "name":  "ink_slime",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_016",
+                        "modelOnly":  "model_only/017_ENM_NML_016_model.png",
+                        "withLabels":  "with_labels/017_ENM_NML_016_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/017_ENM_NML_016_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/017_ENM_NML_016_with_labels.png",
+                        "modelSize":  [
+                                          131,
+                                          110
+                                      ],
+                        "withLabelsSize":  [
+                                               155,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  18,
+                        "assetId":  "ENM_NML_017",
+                        "name":  "paper_ghost",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_017",
+                        "modelOnly":  "model_only/018_ENM_NML_017_model.png",
+                        "withLabels":  "with_labels/018_ENM_NML_017_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/018_ENM_NML_017_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/018_ENM_NML_017_with_labels.png",
+                        "modelSize":  [
+                                          108,
+                                          123
+                                      ],
+                        "withLabelsSize":  [
+                                               167,
+                                               167
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  19,
+                        "assetId":  "ENM_NML_018",
+                        "name":  "bookshelf_guard",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_018",
+                        "modelOnly":  "model_only/019_ENM_NML_018_model.png",
+                        "withLabels":  "with_labels/019_ENM_NML_018_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/019_ENM_NML_018_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/019_ENM_NML_018_with_labels.png",
+                        "modelSize":  [
+                                          117,
+                                          158
+                                      ],
+                        "withLabelsSize":  [
+                                               144,
+                                               167
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  20,
+                        "assetId":  "ENM_NML_019",
+                        "name":  "memory_shard",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_019",
+                        "modelOnly":  "model_only/020_ENM_NML_019_model.png",
+                        "withLabels":  "with_labels/020_ENM_NML_019_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/020_ENM_NML_019_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/020_ENM_NML_019_with_labels.png",
+                        "modelSize":  [
+                                          103,
+                                          158
+                                      ],
+                        "withLabelsSize":  [
+                                               147,
+                                               167
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  21,
+                        "assetId":  "ENM_NML_020",
+                        "name":  "echo_shadow",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_020",
+                        "modelOnly":  "model_only/021_ENM_NML_020_model.png",
+                        "withLabels":  "with_labels/021_ENM_NML_020_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/021_ENM_NML_020_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/021_ENM_NML_020_with_labels.png",
+                        "modelSize":  [
+                                          103,
+                                          158
+                                      ],
+                        "withLabelsSize":  [
+                                               129,
+                                               167
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  22,
+                        "assetId":  "ENM_NML_020_DUP_BARRIER",
+                        "name":  "echo_barrier",
+                        "group":  "normal_enemy_extra",
+                        "sourceId":  "ENM_NML_020",
+                        "modelOnly":  "model_only/022_ENM_NML_020_DUP_BARRIER_model.png",
+                        "withLabels":  "with_labels/022_ENM_NML_020_DUP_BARRIER_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/022_ENM_NML_020_DUP_BARRIER_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/022_ENM_NML_020_DUP_BARRIER_with_labels.png",
+                        "modelSize":  [
+                                          94,
+                                          121
+                                      ],
+                        "withLabelsSize":  [
+                                               135,
+                                               167
+                                           ],
+                        "note":  "Visible extra tile; source image repeats ENM_NML_020."
+                    },
+                    {
+                        "index":  23,
+                        "assetId":  "ENM_NML_021",
+                        "name":  "core_guard",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_021",
+                        "modelOnly":  "model_only/023_ENM_NML_021_model.png",
+                        "withLabels":  "with_labels/023_ENM_NML_021_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/023_ENM_NML_021_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/023_ENM_NML_021_with_labels.png",
+                        "modelSize":  [
+                                          111,
+                                          158
+                                      ],
+                        "withLabelsSize":  [
+                                               132,
+                                               167
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  24,
+                        "assetId":  "ENM_NML_022",
+                        "name":  "flame_fragment",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_023",
+                        "modelOnly":  "model_only/024_ENM_NML_022_model.png",
+                        "withLabels":  "with_labels/024_ENM_NML_022_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/024_ENM_NML_022_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/024_ENM_NML_022_with_labels.png",
+                        "modelSize":  [
+                                          101,
+                                          157
+                                      ],
+                        "withLabelsSize":  [
+                                               124,
+                                               167
+                                           ],
+                        "note":  "Corrected from visible ENM_NML_023 to official ENM_NML_022."
+                    },
+                    {
+                        "index":  25,
+                        "assetId":  "ENM_NML_023",
+                        "name":  "debris_bug",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_023",
+                        "modelOnly":  "model_only/025_ENM_NML_023_model.png",
+                        "withLabels":  "with_labels/025_ENM_NML_023_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/025_ENM_NML_023_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/025_ENM_NML_023_with_labels.png",
+                        "modelSize":  [
+                                          131,
+                                          136
+                                      ],
+                        "withLabelsSize":  [
+                                               131,
+                                               167
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  26,
+                        "assetId":  "ENM_NML_024",
+                        "name":  "drowned_rat",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NML_024",
+                        "modelOnly":  "model_only/026_ENM_NML_024_model.png",
+                        "withLabels":  "with_labels/026_ENM_NML_024_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/026_ENM_NML_024_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/026_ENM_NML_024_with_labels.png",
+                        "modelSize":  [
+                                          140,
+                                          120
+                                      ],
+                        "withLabelsSize":  [
+                                               155,
+                                               167
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  27,
+                        "assetId":  "ENM_NML_025",
+                        "name":  "forgotten",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_NLT_025",
+                        "modelOnly":  "model_only/027_ENM_NML_025_model.png",
+                        "withLabels":  "with_labels/027_ENM_NML_025_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/027_ENM_NML_025_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/027_ENM_NML_025_with_labels.png",
+                        "modelSize":  [
+                                          132,
+                                          190
+                                      ],
+                        "withLabelsSize":  [
+                                               167,
+                                               195
+                                           ],
+                        "note":  "Corrected visible typo ENM_NLT_025."
+                    },
+                    {
+                        "index":  28,
+                        "assetId":  "ENM_NML_026",
+                        "name":  "hollow_king",
+                        "group":  "normal_enemy",
+                        "sourceId":  "ENM_ELT_026",
+                        "modelOnly":  "model_only/028_ENM_NML_026_model.png",
+                        "withLabels":  "with_labels/028_ENM_NML_026_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/028_ENM_NML_026_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/028_ENM_NML_026_with_labels.png",
+                        "modelSize":  [
+                                          132,
+                                          186
+                                      ],
+                        "withLabelsSize":  [
+                                               144,
+                                               195
+                                           ],
+                        "note":  "Corrected visible typo ENM_ELT_026."
+                    },
+                    {
+                        "index":  29,
+                        "assetId":  "ENM_ELT_001",
+                        "name":  "ash_gargoyle",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_001",
+                        "modelOnly":  "model_only/029_ENM_ELT_001_model.png",
+                        "withLabels":  "with_labels/029_ENM_ELT_001_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/029_ENM_ELT_001_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/029_ENM_ELT_001_with_labels.png",
+                        "modelSize":  [
+                                          153,
+                                          158
+                                      ],
+                        "withLabelsSize":  [
+                                               158,
+                                               163
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  30,
+                        "assetId":  "ENM_ELT_002",
+                        "name":  "giant_crystal_spider",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_002",
+                        "modelOnly":  "model_only/030_ENM_ELT_002_model.png",
+                        "withLabels":  "with_labels/030_ENM_ELT_002_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/030_ENM_ELT_002_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/030_ENM_ELT_002_with_labels.png",
+                        "modelSize":  [
+                                          166,
+                                          158
+                                      ],
+                        "withLabelsSize":  [
+                                               172,
+                                               163
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  31,
+                        "assetId":  "ENM_ELT_003",
+                        "name":  "echo_statue",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_003",
+                        "modelOnly":  "model_only/031_ENM_ELT_003_model.png",
+                        "withLabels":  "with_labels/031_ENM_ELT_003_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/031_ENM_ELT_003_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/031_ENM_ELT_003_with_labels.png",
+                        "modelSize":  [
+                                          104,
+                                          158
+                                      ],
+                        "withLabelsSize":  [
+                                               150,
+                                               163
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  32,
+                        "assetId":  "ENM_ELT_004",
+                        "name":  "forge_giant",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_005",
+                        "modelOnly":  "model_only/032_ENM_ELT_004_model.png",
+                        "withLabels":  "with_labels/032_ENM_ELT_004_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/032_ENM_ELT_004_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/032_ENM_ELT_004_with_labels.png",
+                        "modelSize":  [
+                                          142,
+                                          157
+                                      ],
+                        "withLabelsSize":  [
+                                               154,
+                                               163
+                                           ],
+                        "note":  "Corrected visible duplicate ENM_ELT_005 to official ENM_ELT_004."
+                    },
+                    {
+                        "index":  33,
+                        "assetId":  "ENM_ELT_005",
+                        "name":  "slag_giant",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_005",
+                        "modelOnly":  "model_only/033_ENM_ELT_005_model.png",
+                        "withLabels":  "with_labels/033_ENM_ELT_005_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/033_ENM_ELT_005_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/033_ENM_ELT_005_with_labels.png",
+                        "modelSize":  [
+                                          148,
+                                          157
+                                      ],
+                        "withLabelsSize":  [
+                                               149,
+                                               163
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  34,
+                        "assetId":  "ENM_ELT_006",
+                        "name":  "tower_knight",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_006",
+                        "modelOnly":  "model_only/034_ENM_ELT_006_model.png",
+                        "withLabels":  "with_labels/034_ENM_ELT_006_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/034_ENM_ELT_006_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/034_ENM_ELT_006_with_labels.png",
+                        "modelSize":  [
+                                          149,
+                                          159
+                                      ],
+                        "withLabelsSize":  [
+                                               169,
+                                               163
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  35,
+                        "assetId":  "ENM_ELT_007",
+                        "name":  "storm_core",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_007",
+                        "modelOnly":  "model_only/035_ENM_ELT_007_model.png",
+                        "withLabels":  "with_labels/035_ENM_ELT_007_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/035_ENM_ELT_007_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/035_ENM_ELT_007_with_labels.png",
+                        "modelSize":  [
+                                          120,
+                                          121
+                                      ],
+                        "withLabelsSize":  [
+                                               214,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  36,
+                        "assetId":  "ENM_ELT_008",
+                        "name":  "knowledge_keeper",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_008",
+                        "modelOnly":  "model_only/036_ENM_ELT_008_model.png",
+                        "withLabels":  "with_labels/036_ENM_ELT_008_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/036_ENM_ELT_008_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/036_ENM_ELT_008_with_labels.png",
+                        "modelSize":  [
+                                          161,
+                                          162
+                                      ],
+                        "withLabelsSize":  [
+                                               214,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  37,
+                        "assetId":  "ENM_ELT_009",
+                        "name":  "memory_guard",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_009",
+                        "modelOnly":  "model_only/037_ENM_ELT_009_model.png",
+                        "withLabels":  "with_labels/037_ENM_ELT_009_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/037_ENM_ELT_009_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/037_ENM_ELT_009_with_labels.png",
+                        "modelSize":  [
+                                          134,
+                                          124
+                                      ],
+                        "withLabelsSize":  [
+                                               212,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  38,
+                        "assetId":  "ENM_ELT_010",
+                        "name":  "ember_king_elite",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_010",
+                        "modelOnly":  "model_only/038_ENM_ELT_010_model.png",
+                        "withLabels":  "with_labels/038_ENM_ELT_010_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/038_ENM_ELT_010_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/038_ENM_ELT_010_with_labels.png",
+                        "modelSize":  [
+                                          158,
+                                          160
+                                      ],
+                        "withLabelsSize":  [
+                                               202,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  39,
+                        "assetId":  "ENM_ELT_011",
+                        "name":  "abyss_drowner",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_011",
+                        "modelOnly":  "model_only/039_ENM_ELT_011_model.png",
+                        "withLabels":  "with_labels/039_ENM_ELT_011_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/039_ENM_ELT_011_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/039_ENM_ELT_011_with_labels.png",
+                        "modelSize":  [
+                                          111,
+                                          125
+                                      ],
+                        "withLabelsSize":  [
+                                               190,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  40,
+                        "assetId":  "ENM_ELT_012",
+                        "name":  "fracture_echo",
+                        "group":  "elite_enemy",
+                        "sourceId":  "ENM_ELT_012",
+                        "modelOnly":  "model_only/040_ENM_ELT_012_model.png",
+                        "withLabels":  "with_labels/040_ENM_ELT_012_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/040_ENM_ELT_012_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/040_ENM_ELT_012_with_labels.png",
+                        "modelSize":  [
+                                          148,
+                                          160
+                                      ],
+                        "withLabelsSize":  [
+                                               229,
+                                               162
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  41,
+                        "assetId":  "BOSS_001",
+                        "name":  "crystal_guardian",
+                        "group":  "boss",
+                        "sourceId":  "BOSS_001",
+                        "modelOnly":  "model_only/041_BOSS_001_model.png",
+                        "withLabels":  "with_labels/041_BOSS_001_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/041_BOSS_001_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/041_BOSS_001_with_labels.png",
+                        "modelSize":  [
+                                          165,
+                                          165
+                                      ],
+                        "withLabelsSize":  [
+                                               189,
+                                               170
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  42,
+                        "assetId":  "BOSS_002",
+                        "name":  "forge_colossus",
+                        "group":  "boss",
+                        "sourceId":  "BOSS_002",
+                        "modelOnly":  "model_only/042_BOSS_002_model.png",
+                        "withLabels":  "with_labels/042_BOSS_002_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/042_BOSS_002_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/042_BOSS_002_with_labels.png",
+                        "modelSize":  [
+                                          187,
+                                          165
+                                      ],
+                        "withLabelsSize":  [
+                                               201,
+                                               170
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  43,
+                        "assetId":  "BOSS_003",
+                        "name":  "wind_wing",
+                        "group":  "boss",
+                        "sourceId":  "BOSS_003",
+                        "modelOnly":  "model_only/043_BOSS_003_model.png",
+                        "withLabels":  "with_labels/043_BOSS_003_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/043_BOSS_003_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/043_BOSS_003_with_labels.png",
+                        "modelSize":  [
+                                          222,
+                                          130
+                                      ],
+                        "withLabelsSize":  [
+                                               228,
+                                               170
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  44,
+                        "assetId":  "BOSS_004",
+                        "name":  "knowledge_devourer",
+                        "group":  "boss",
+                        "sourceId":  "BOSS_004",
+                        "modelOnly":  "model_only/044_BOSS_004_model.png",
+                        "withLabels":  "with_labels/044_BOSS_004_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/044_BOSS_004_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/044_BOSS_004_with_labels.png",
+                        "modelSize":  [
+                                          205,
+                                          165
+                                      ],
+                        "withLabelsSize":  [
+                                               222,
+                                               170
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  45,
+                        "assetId":  "BOSS_005",
+                        "name":  "ember_king_boss",
+                        "group":  "boss",
+                        "sourceId":  "BOSS_005",
+                        "modelOnly":  "model_only/045_BOSS_005_model.png",
+                        "withLabels":  "with_labels/045_BOSS_005_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/045_BOSS_005_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/045_BOSS_005_with_labels.png",
+                        "modelSize":  [
+                                          192,
+                                          165
+                                      ],
+                        "withLabelsSize":  [
+                                               192,
+                                               170
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  46,
+                        "assetId":  "BOSS_006",
+                        "name":  "primal_flame",
+                        "group":  "boss",
+                        "sourceId":  "BOSS_006",
+                        "modelOnly":  "model_only/046_BOSS_006_model.png",
+                        "withLabels":  "with_labels/046_BOSS_006_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/046_BOSS_006_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/046_BOSS_006_with_labels.png",
+                        "modelSize":  [
+                                          184,
+                                          165
+                                      ],
+                        "withLabelsSize":  [
+                                               229,
+                                               170
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  47,
+                        "assetId":  "BOSS_H01",
+                        "name":  "ash_dragon",
+                        "group":  "boss",
+                        "sourceId":  "BOSS_H01",
+                        "modelOnly":  "model_only/047_BOSS_H01_model.png",
+                        "withLabels":  "with_labels/047_BOSS_H01_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/047_BOSS_H01_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/047_BOSS_H01_with_labels.png",
+                        "modelSize":  [
+                                          243,
+                                          171
+                                      ],
+                        "withLabelsSize":  [
+                                               265,
+                                               192
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  48,
+                        "assetId":  "BOSS_H02",
+                        "name":  "void_echo",
+                        "group":  "boss",
+                        "sourceId":  "BOSS_H02",
+                        "modelOnly":  "model_only/048_BOSS_H02_model.png",
+                        "withLabels":  "with_labels/048_BOSS_H02_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/048_BOSS_H02_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/048_BOSS_H02_with_labels.png",
+                        "modelSize":  [
+                                          225,
+                                          184
+                                      ],
+                        "withLabelsSize":  [
+                                               273,
+                                               192
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  49,
+                        "assetId":  "NPC_AYLA",
+                        "name":  "blacksmith_ayla",
+                        "group":  "npc",
+                        "sourceId":  "NPC_AYLA",
+                        "modelOnly":  "model_only/049_NPC_AYLA_model.png",
+                        "withLabels":  "with_labels/049_NPC_AYLA_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/049_NPC_AYLA_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/049_NPC_AYLA_with_labels.png",
+                        "modelSize":  [
+                                          173,
+                                          163
+                                      ],
+                        "withLabelsSize":  [
+                                               183,
+                                               164
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  50,
+                        "assetId":  "NPC_ED",
+                        "name":  "gravekeeper_ed",
+                        "group":  "npc",
+                        "sourceId":  "NPC_ED",
+                        "modelOnly":  "model_only/050_NPC_ED_model.png",
+                        "withLabels":  "with_labels/050_NPC_ED_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/050_NPC_ED_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/050_NPC_ED_with_labels.png",
+                        "modelSize":  [
+                                          160,
+                                          163
+                                      ],
+                        "withLabelsSize":  [
+                                               168,
+                                               164
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  51,
+                        "assetId":  "NPC_MIRA",
+                        "name":  "merchant_mira",
+                        "group":  "npc",
+                        "sourceId":  "NPC_MIRA",
+                        "modelOnly":  "model_only/051_NPC_MIRA_model.png",
+                        "withLabels":  "with_labels/051_NPC_MIRA_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/051_NPC_MIRA_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/051_NPC_MIRA_with_labels.png",
+                        "modelSize":  [
+                                          160,
+                                          156
+                                      ],
+                        "withLabelsSize":  [
+                                               178,
+                                               164
+                                           ],
+                        "note":  ""
+                    },
+                    {
+                        "index":  52,
+                        "assetId":  "NPC_SAYEN",
+                        "name":  "librarian_sayen",
+                        "group":  "npc",
+                        "sourceId":  "NPC_SAYEN",
+                        "modelOnly":  "model_only/052_NPC_SAYEN_model.png",
+                        "withLabels":  "with_labels/052_NPC_SAYEN_with_labels.png",
+                        "publicModelOnly":  "/generated/oyq_current_handdrawn_crops/model_only/052_NPC_SAYEN_model.png",
+                        "publicWithLabels":  "/generated/oyq_current_handdrawn_crops/with_labels/052_NPC_SAYEN_with_labels.png",
+                        "modelSize":  [
+                                          155,
+                                          157
+                                      ],
+                        "withLabelsSize":  [
+                                               194,
+                                               164
+                                           ],
+                        "note":  ""
+                    }
+                ]
+}

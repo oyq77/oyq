@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="ICO_ANCIENT_EMBER">
+  <title>ICO_ANCIENT_EMBER</title>
+  <desc>Inkscape-compatible SVG asset. All visible shapes are path elements with Bezier C commands, solid fills, rounded strokes, and slight hand-drawn jitter.</desc>
+  <path data-layer="blue_ember_base" d="M16.34,2.40 C11.36,2.55 10.50,3.96 8.12,11.57 C5.91,19.28 6.99,18.68 9.92,25.24 C12.75,31.84 11.68,30.98 16.88,30.72 C21.86,30.17 22.71,30.76 24.63,24.06 C26.45,17.37 25.68,18.67 22.76,11.26 C19.74,4.05 21.47,2.37 16.34,2.40" fill="#2980b9" fill-opacity="1" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path data-layer="blue_ember_mid" d="M16.04,6.74 C12.91,6.58 12.04,10.30 12.17,16.93 C12.32,23.44 13.25,26.10 16.21,26.15 C19.18,26.18 21.17,23.74 21.09,16.98 C21.17,10.41 19.14,6.86 16.04,6.74" fill="#85c1e9" fill-opacity="0.7" stroke="#1a5276" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path data-layer="blue_ember_hot" d="M17.13,11.81 C15.28,12.12 14.64,14.81 14.71,18.29 C14.78,21.65 15.55,22.18 17.18,21.87 C18.81,21.37 19.81,20.58 19.79,17.20 C19.78,13.78 18.93,11.51 17.13,11.81" fill="#ffffff" fill-opacity="0.75" stroke="#85c1e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

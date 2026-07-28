@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-07-24T06:53:31.526Z",
+  "method": "Inkscape-compatible pure SVG path assets",
+  "rules": [
+    "No Godot draw_* API",
+    "No rect/circle elements",
+    "All visible shapes are path elements",
+    "Path data uses Bezier C commands and no L/H/V straight-line commands",
+    "Solid fills only, no gradients",
+    "Rounded strokes 1.5-3px",
+    "2-3 visual layers per asset: base, shadow, highlight"
+  ],
+  "palette": {
+    "black": "#1a1a1a",
+    "deepGray": "#2d2d2d",
+    "ashGray": "#8c8279",
+    "ashWhite": "#d5d8dc",
+    "darkBlue": "#1a5276",
+    "blue": "#6ba4b8",
+    "flameDeep": "#2980b9",
+    "flameBright": "#85c1e9",
+    "white": "#ffffff",
+    "orange": "#e67e22",
+    "gold": "#d4ac0d",
+    "crystal": "#85c1e9",
+    "red": "#8e2f2f",
+    "green": "#477a54",
+    "leather": "#3a2a22",
+    "coldBlack": "#0b1118"
+  },
+  "assets": [
+    {
+      "id": "CHR_PLR_001_JIN_IDLE",
+      "category": "characters",
+      "viewBox": "0 0 64 96",
+      "file": "art_library/02_concepts/svg_assets/p0/characters/CHR_PLR_001_JIN_IDLE.svg"
+    },
+    {
+      "id": "NPC_ED_FORGEMASTER_IDLE",
+      "category": "characters",
+      "viewBox": "0 0 64 96",
+      "file": "art_library/02_concepts/svg_assets/p0/characters/NPC_ED_FORGEMASTER_IDLE.svg"
+    },
+    {
+      "id": "ENM_NML_001_ASH_CRAWLER",
+      "category": "enemies",
+      "viewBox": "0 0 48 32",
+      "file": "art_library/02_concepts/svg_assets/p0/enemies/ENM_NML_001_ASH_CRAWLER.svg"
+    },
+    {
+      "id": "ENM_NML_002_ASH_MOTH",
+      "category": "enemies",
+      "viewBox": "0 0 48 48",
+      "file": "art_library/02_concepts/svg_assets/p0/enemies/ENM_NML_002_ASH_MOTH.svg"
+    },
+    {
+      "id": "ENM_NML_003_CAVE_BAT",
+      "category": "enemies",
+      "viewBox": "0 0 48 32",
+      "file": "art_library/02_concepts/svg_assets/p0/enemies/ENM_NML_003_CAVE_BAT.svg"
+    },
+    {
+      "id": "ENM_NML_004_CRYSTAL_SPIDER",
+      "category": "enemies",
+      "viewBox": "0 0 48 48",
+      "file": "art_library/02_concepts/svg_assets/p0/enemies/ENM_NML_004_CRYSTAL_SPIDER.svg"
+    },
+    {
+      "id": "ENM_ELT_001_GRAVE_GARGOYLE",
+      "category": "enemies",
+      "viewBox": "0 0 64 80",
+      "file": "art_library/02_concepts/svg_assets/p0/enemies/ENM_ELT_001_GRAVE_GARGOYLE.svg"
+    },
+    {
+      "id": "BOSS_001_CRYSTAL_GUARDIAN",
+      "category": "enemies",
+      "viewBox": "0 0 160 160",
+      "file": "art_library/02_concepts/svg_assets/p0/enemies/BOSS_001_CRYSTAL_GUARDIAN.svg"
+    },
+    {
+      "id": "ICO_CINDER",
+      "category": "items",
+      "viewBox": "0 0 32 32",
+      "file": "art_library/02_concepts/svg_assets/p0/items/ICO_CINDER.svg"
+    },
+    {
+      "id": "ICO_ANCIENT_EMBER",
+      "category": "items",
+      "viewBox": "0 0 32 32",
+      "file": "art_library/02_concepts/svg_assets/p0/items/ICO_ANCIENT_EMBER.svg"
+    },
+    {
+      "id": "ICO_LIFE_SHARD",
+      "category": "items",
+      "viewBox": "0 0 48 48",
+      "file": "art_library/02_concepts/svg_assets/p0/items/ICO_LIFE_SHARD.svg"
+    },
+    {
+      "id": "ICO_ENERGY_SHARD",
+      "category": "items",
+      "viewBox": "0 0 48 48",
+      "file": "art_library/02_concepts/svg_assets/p0/items/ICO_ENERGY_SHARD.svg"
+    },
+    {
+      "id": "ICO_HP_POTION",
+      "category": "items",
+      "viewBox": "0 0 48 48",
+      "file": "art_library/02_concepts/svg_assets/p0/items/ICO_HP_POTION.svg"
+    },
+    {
+      "id": "ICO_EP_POTION",
+      "category": "items",
+      "viewBox": "0 0 48 48",
+      "file": "art_library/02_concepts/svg_assets/p0/items/ICO_EP_POTION.svg"
+    }
+  ]
+}

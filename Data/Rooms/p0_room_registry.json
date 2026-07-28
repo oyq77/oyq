@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "rooms": {
+    "p0_enemy_spawn_test": {
+      "scene": "res://Scenes/Debug/P0EnemySpawnTestRoom.tscn"
+    },
+    "p0_boss_001_test": {
+      "scene": "res://Scenes/Debug/P0Boss001TestRoom.tscn"
+    },
+    "p0_next_room_stub": {
+      "scene": "res://Scenes/Debug/P0NextRoomStub.tscn"
+    }
+  },
+  "connections": [
+    {
+      "from": "p0_enemy_spawn_test",
+      "to": "p0_boss_001_test",
+      "entry_spawn_id": "from_p0_enemy_spawn_test"
+    },
+    {
+      "from": "p0_enemy_spawn_test",
+      "to": "p0_next_room_stub",
+      "entry_spawn_id": "from_p0_enemy_spawn_test"
+    },
+    {
+      "from": "p0_boss_001_test",
+      "to": "p0_enemy_spawn_test",
+      "entry_spawn_id": "default"
+    },
+    {
+      "from": "p0_next_room_stub",
+      "to": "p0_enemy_spawn_test",
+      "entry_spawn_id": "from_p0_next_room_stub"
+    }
+  ]
+}

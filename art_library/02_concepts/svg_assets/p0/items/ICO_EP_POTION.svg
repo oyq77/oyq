@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="ICO_EP_POTION">
+  <title>ICO_EP_POTION</title>
+  <desc>Inkscape-compatible SVG asset. All visible shapes are path elements with Bezier C commands, solid fills, rounded strokes, and slight hand-drawn jitter.</desc>
+  <path data-layer="bottle" d="M18.90,5.61 C22.37,2 26.03,2.27 29.46,6.34 C33.01,10.31 25.70,9.80 28.52,16.82 C31.54,24.42 35.66,19.02 37.21,27.53 C39.32,35.83 38.37,35.72 33.91,41.55 C29.64,47.29 31.18,45.24 24.07,45.07 C17.20,44.73 17.54,46.26 13.51,40.51 C9.41,35.10 9.54,35.48 11.63,28.08 C13.29,20.19 17.27,24.94 19.55,17.67 C22.40,10.25 15.64,9.70 18.90,5.61" fill="#d5d8dc" fill-opacity="1" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path data-layer="liquid" d="M15.56,29.51 C18.93,24.79 18.18,25 24.71,24.80 C31.17,24.89 32.05,23.38 34.80,28.73 C37.75,33.68 37.21,34.42 33.08,39.47 C28.91,44.82 29.87,44.04 23.67,43.69 C17.42,42.88 18.46,42.42 15.87,37.61 C13.28,32.93 12.58,34.15 15.56,29.51" fill="#2980b9" fill-opacity="0.86" stroke="#1a5276" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path data-layer="liquid_high" d="M22.74,26.94 C26.11,25.92 28.05,26.84 29.83,30.34 C31.15,34.24 29.68,34.88 27.52,37.95 C25.08,40.98 25.05,41.25 22.38,40.02 C19.23,38.80 19.14,37.64 19.22,33.50 C19.61,28.85 19.34,28.05 22.74,26.94" fill="#85c1e9" fill-opacity="0.5" stroke="#6ba4b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

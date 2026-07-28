@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="ICO_LIFE_SHARD">
+  <title>ICO_LIFE_SHARD</title>
+  <desc>Inkscape-compatible SVG asset. All visible shapes are path elements with Bezier C commands, solid fills, rounded strokes, and slight hand-drawn jitter.</desc>
+  <path data-layer="life_shard_base" d="M24.54,8.79 C16.23,9.61 17.78,9.28 12,15.87 C6.41,21.80 4.97,18.58 8.49,27.21 C12.17,35.84 12.61,40.48 22.35,41.25 C31.89,42.13 32.84,37.54 37.21,28.63 C41.89,19.30 39.42,20.87 35.38,14.08 C30.89,7.29 32.70,8.27 24.54,8.79" fill="#8e2f2f" fill-opacity="1" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path data-layer="life_shadow" d="M20.86,18.90 C16.09,20.24 10.36,22.38 11.28,28.52 C12.35,35.24 18.44,39.30 23.59,38.05 C28.75,36.99 26.47,31.32 25.56,25.02 C24.62,18.15 25.68,17.40 20.86,18.90" fill="#1a1a1a" fill-opacity="0.28" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path data-layer="life_highlight" d="M23.79,11.65 C21.05,10.42 18.52,12.36 16.20,17.54 C13.19,22.44 13.12,24.60 15.81,25.87 C18.54,26.85 21.17,26.58 24.01,21.44 C26.37,16.98 26.05,13.18 23.79,11.65" fill="#d5d8dc" fill-opacity="0.35" stroke="#8e2f2f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

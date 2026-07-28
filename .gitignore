@@ -1,0 +1,7 @@
+.godot/
+tmp/
+tools/external/
+tools/*
+!tools/art_generation/
+tools/art_generation/*
+!tools/art_generation/generate_p0_handdrawn_spritesheets.mjs

@@ -1,0 +1,391 @@
+{
+  "generatedAt": "2026-07-27T17:11:02.640Z",
+  "refinement": "edge_motion_collision_v1",
+  "actors": [
+    {
+      "id": "CHR_PLR_001",
+      "idle": "Assets/Characters/P0/SpritesheetsRefined/CHR_PLR_001_idle_refined_8f.png",
+      "frameSize": [
+        192,
+        288
+      ],
+      "actions": [
+        {
+          "action": "idle",
+          "out": "Assets/Characters/P0/ActionSheets/CHR_PLR_001_idle_refined_8f.png",
+          "frameSize": [
+            192,
+            288
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "move",
+          "out": "Assets/Characters/P0/ActionSheets/CHR_PLR_001_move_refined_8f.png",
+          "frameSize": [
+            192,
+            288
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "attack",
+          "out": "Assets/Characters/P0/ActionSheets/CHR_PLR_001_attack_refined_6f.png",
+          "frameSize": [
+            192,
+            288
+          ],
+          "frameCount": 6
+        },
+        {
+          "action": "hurt",
+          "out": "Assets/Characters/P0/ActionSheets/CHR_PLR_001_hurt_refined_4f.png",
+          "frameSize": [
+            192,
+            288
+          ],
+          "frameCount": 4
+        },
+        {
+          "action": "death",
+          "out": "Assets/Characters/P0/ActionSheets/CHR_PLR_001_death_refined_6f.png",
+          "frameSize": [
+            192,
+            288
+          ],
+          "frameCount": 6
+        }
+      ]
+    },
+    {
+      "id": "ENM_NML_001",
+      "idle": "Assets/Characters/P0/SpritesheetsRefined/ENM_NML_001_ash_crawler_idle_refined_8f.png",
+      "frameSize": [
+        160,
+        128
+      ],
+      "actions": [
+        {
+          "action": "idle",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_001_ash_crawler_idle_refined_8f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "move",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_001_ash_crawler_move_refined_8f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "attack",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_001_ash_crawler_attack_refined_6f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 6
+        },
+        {
+          "action": "hurt",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_001_ash_crawler_hurt_refined_4f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 4
+        },
+        {
+          "action": "death",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_001_ash_crawler_death_refined_6f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 6
+        }
+      ]
+    },
+    {
+      "id": "ENM_NML_002",
+      "idle": "Assets/Characters/P0/SpritesheetsRefined/ENM_NML_002_ash_moth_idle_refined_8f.png",
+      "frameSize": [
+        160,
+        128
+      ],
+      "actions": [
+        {
+          "action": "idle",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_002_ash_moth_idle_refined_8f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "move",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_002_ash_moth_move_refined_8f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "attack",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_002_ash_moth_attack_refined_6f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 6
+        },
+        {
+          "action": "hurt",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_002_ash_moth_hurt_refined_4f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 4
+        },
+        {
+          "action": "death",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_002_ash_moth_death_refined_6f.png",
+          "frameSize": [
+            160,
+            128
+          ],
+          "frameCount": 6
+        }
+      ]
+    },
+    {
+      "id": "ENM_NML_003",
+      "idle": "Assets/Characters/P0/SpritesheetsRefined/ENM_NML_003_cave_bat_idle_refined_8f.png",
+      "frameSize": [
+        160,
+        160
+      ],
+      "actions": [
+        {
+          "action": "idle",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_003_cave_bat_idle_refined_8f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "move",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_003_cave_bat_move_refined_8f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "attack",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_003_cave_bat_attack_refined_6f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 6
+        },
+        {
+          "action": "hurt",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_003_cave_bat_hurt_refined_4f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 4
+        },
+        {
+          "action": "death",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_003_cave_bat_death_refined_6f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 6
+        }
+      ]
+    },
+    {
+      "id": "ENM_NML_004",
+      "idle": "Assets/Characters/P0/SpritesheetsRefined/ENM_NML_004_crystal_spider_idle_refined_8f.png",
+      "frameSize": [
+        160,
+        160
+      ],
+      "actions": [
+        {
+          "action": "idle",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_004_crystal_spider_idle_refined_8f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "move",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_004_crystal_spider_move_refined_8f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "attack",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_004_crystal_spider_attack_refined_6f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 6
+        },
+        {
+          "action": "hurt",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_004_crystal_spider_hurt_refined_4f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 4
+        },
+        {
+          "action": "death",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_NML_004_crystal_spider_death_refined_6f.png",
+          "frameSize": [
+            160,
+            160
+          ],
+          "frameCount": 6
+        }
+      ]
+    },
+    {
+      "id": "ENM_ELT_001",
+      "idle": "Assets/Characters/P0/SpritesheetsRefined/ENM_ELT_001_grave_gargoyle_idle_refined_8f.png",
+      "frameSize": [
+        192,
+        192
+      ],
+      "actions": [
+        {
+          "action": "idle",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_ELT_001_grave_gargoyle_idle_refined_8f.png",
+          "frameSize": [
+            192,
+            192
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "move",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_ELT_001_grave_gargoyle_move_refined_8f.png",
+          "frameSize": [
+            192,
+            192
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "attack",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_ELT_001_grave_gargoyle_attack_refined_6f.png",
+          "frameSize": [
+            192,
+            192
+          ],
+          "frameCount": 6
+        },
+        {
+          "action": "hurt",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_ELT_001_grave_gargoyle_hurt_refined_4f.png",
+          "frameSize": [
+            192,
+            192
+          ],
+          "frameCount": 4
+        },
+        {
+          "action": "death",
+          "out": "Assets/Characters/P0/ActionSheets/ENM_ELT_001_grave_gargoyle_death_refined_6f.png",
+          "frameSize": [
+            192,
+            192
+          ],
+          "frameCount": 6
+        }
+      ]
+    },
+    {
+      "id": "BOSS_001",
+      "idle": "Assets/Characters/P0/SpritesheetsRefined/BOSS_001_crystal_guardian_idle_refined_8f.png",
+      "frameSize": [
+        256,
+        256
+      ],
+      "actions": [
+        {
+          "action": "idle",
+          "out": "Assets/Characters/P0/ActionSheets/BOSS_001_crystal_guardian_idle_refined_8f.png",
+          "frameSize": [
+            256,
+            256
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "move",
+          "out": "Assets/Characters/P0/ActionSheets/BOSS_001_crystal_guardian_move_refined_8f.png",
+          "frameSize": [
+            256,
+            256
+          ],
+          "frameCount": 8
+        },
+        {
+          "action": "attack",
+          "out": "Assets/Characters/P0/ActionSheets/BOSS_001_crystal_guardian_attack_refined_6f.png",
+          "frameSize": [
+            256,
+            256
+          ],
+          "frameCount": 6
+        },
+        {
+          "action": "hurt",
+          "out": "Assets/Characters/P0/ActionSheets/BOSS_001_crystal_guardian_hurt_refined_4f.png",
+          "frameSize": [
+            256,
+            256
+          ],
+          "frameCount": 4
+        },
+        {
+          "action": "death",
+          "out": "Assets/Characters/P0/ActionSheets/BOSS_001_crystal_guardian_death_refined_6f.png",
+          "frameSize": [
+            256,
+            256
+          ],
+          "frameCount": 6
+        }
+      ]
+    }
+  ]
+}

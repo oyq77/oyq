@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="ICO_ENERGY_SHARD">
+  <title>ICO_ENERGY_SHARD</title>
+  <desc>Inkscape-compatible SVG asset. All visible shapes are path elements with Bezier C commands, solid fills, rounded strokes, and slight hand-drawn jitter.</desc>
+  <path data-layer="energy_shard_base" d="M23.45,4.98 C15.42,4.84 11.74,9.09 12.38,22.62 C12.56,36.51 16.37,44.87 24.25,44.69 C32.38,44.16 36.53,35.86 36.39,22.18 C36.42,9.07 31.38,5.03 23.45,4.98" fill="#2980b9" fill-opacity="1" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path data-layer="energy_mid" d="M24.87,9.59 C20.42,9.29 17.71,13.03 18.19,22.93 C18.47,32.55 21.06,37.67 25.42,38.06 C29.82,38.46 31.33,33.36 31.39,23.90 C30.89,14.04 29.27,10.21 24.87,9.59" fill="#6ba4b8" fill-opacity="0.68" stroke="#1a5276" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path data-layer="energy_high" d="M25.04,12.80 C22.88,12.69 21.88,16.81 22.06,22.86 C22.20,28.83 22.87,30.48 25.11,30.29 C27.39,30.38 28.75,28.61 28.72,22.75 C28.63,16.71 27.43,12.77 25.04,12.80" fill="#ffffff" fill-opacity="0.65" stroke="#85c1e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
